@@ -4,7 +4,7 @@
 class Taprun < Formula
   desc "Interface automation runtime — programs beat prompts"
   homepage "https://taprun.dev"
-  version "0.30.1"
+  version "0.30.2"
   license :cannot_represent
   # `brew install LeonTing1010/tap/tap` (the original install command in
   # docs / blog posts / user terminals) must continue to resolve. Per
@@ -18,21 +18,21 @@ class Taprun < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/LeonTing1010/tap/releases/download/v0.30.1/tap-macos-arm64"
-      sha256 "662ac47f4e13cad6791cbfbfb7509f9a592faf3e6ed28c13d1e2c22c0fcee88e"
+      url "https://github.com/LeonTing1010/tap/releases/download/v0.30.2/tap-macos-arm64"
+      sha256 "f1ee3636f7005fa87edcd82deb2f86261ae0a7ed01cc29de52c36149a17fa75c"
     else
-      url "https://github.com/LeonTing1010/tap/releases/download/v0.30.1/tap-macos-x64"
-      sha256 "764a8f6eb84b5297f25d3c1b4e7124f2661182f55fcd113c4a00ae69b01cfc24"
+      url "https://github.com/LeonTing1010/tap/releases/download/v0.30.2/tap-macos-x64"
+      sha256 "68d162f19acc810fab17c98c94079baf0e83f3920534d7a55aada68cd9cae0a3"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/LeonTing1010/tap/releases/download/v0.30.1/tap-linux-arm64"
-      sha256 "8cbe221ac16911864e7c3b10679bd49c0ec04ef2840edb5ba5e87fff17a8371a"
+      url "https://github.com/LeonTing1010/tap/releases/download/v0.30.2/tap-linux-arm64"
+      sha256 "70a58ab8656e8bdce4af4a54334da5754763ed141877437533b6f97764253a26"
     else
-      url "https://github.com/LeonTing1010/tap/releases/download/v0.30.1/tap-linux-x64"
-      sha256 "c990f7a927a224688183689a217bf50a761e142c3e1f3ef369c57da55cd07b6d"
+      url "https://github.com/LeonTing1010/tap/releases/download/v0.30.2/tap-linux-x64"
+      sha256 "7c3370d2e8b045a41b8049c3ccf1d2705b431a9785732847e6eac0bf8dd1922c"
     end
   end
 
